@@ -1,7 +1,12 @@
-package at.thomasfroech.students.students;
+package at.thomasfroech.students.students.commands;
 
 import at.thomasfroech.students.common.PostalAddress;
-import at.thomasfroech.students.students.commands.StudentNoteCommand;
+import at.thomasfroech.students.students.richtypes.StudentPhone;
+import at.thomasfroech.students.students.StudentStatusEnum;
+import at.thomasfroech.students.students.richtypes.CompanyName;
+import at.thomasfroech.students.students.richtypes.StudentEmail;
+import at.thomasfroech.students.students.richtypes.StudentFirstName;
+import at.thomasfroech.students.students.richtypes.StudentLastName;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 
