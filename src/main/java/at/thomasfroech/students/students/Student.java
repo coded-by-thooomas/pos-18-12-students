@@ -1,6 +1,7 @@
 package at.thomasfroech.students.students;
 
 
+import at.thomasfroech.students.common.PostalAddress;
 import at.thomasfroech.students.common.StudentRef;
 
 import java.time.LocalDate;
