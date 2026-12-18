@@ -1,4 +1,4 @@
 package at.thomasfroech.students.students;
 
-public record PostalAddress() {
+public record NoteText() {
 }
