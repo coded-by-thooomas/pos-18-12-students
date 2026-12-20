@@ -1,4 +1,4 @@
 package at.thomasfroech.students.students.richtypes;
 
-public record CompanyName() {
+public record CompanyName(String value) {
 }

@@ -1,4 +1,4 @@
 package at.thomasfroech.students.students.richtypes;
 
-public record StudentFirstName() {
+public record StudentFirstName(String value) {
 }
